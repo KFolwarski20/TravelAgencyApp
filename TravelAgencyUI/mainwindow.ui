@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1440</width>
+    <height>900</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#Form {
+background: qconicalgradient(cx:0.0895522, cy:0, angle:135, stop:0 rgba(0, 45, 255, 48), stop:0.333333 rgba(9, 0, 14, 130), stop:0.375 rgba(11, 0, 56, 255), stop:0.423533 rgba(3, 24, 35, 255), stop:0.45 rgba(32, 5, 104, 208), stop:0.497512 rgba(26, 19, 40, 255), stop:0.616915 rgba(18, 34, 35, 130), stop:0.651741 rgba(45, 34, 92, 255), stop:0.681592 rgba(16, 0, 45, 255), stop:1 rgba(255, 255, 0, 69));}</string>
+  </property>
+  <widget class="QWidget" name="gridLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>700</x>
+     <y>110</y>
+     <width>601</width>
+     <height>271</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_3">
+    <item row="0" column="3">
+     <widget class="QPushButton" name="pushButtonTrips">
+      <property name="text">
+       <string>Trips</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="2">
+     <widget class="QPushButton" name="pushButtonHotels">
+      <property name="text">
+       <string>Hotels</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="0">
+     <widget class="QPushButton" name="pushButtonClients">
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <property name="text">
+       <string>Clients</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="1">
+     <widget class="QPushButton" name="pushButtonReservations">
+      <property name="text">
+       <string>Reservations</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>120</width>
+     <height>901</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background: qlineargradient(spread:pad, x1:0, y1:0.222, x2:0.716, y2:0.955, stop:0 rgba(8, 12, 81, 255), stop:0.631841 rgba(47, 92, 159, 255), stop:0.9801 rgba(33, 62, 80, 255));
+border-right: 2px solid yellow;</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
